@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Note-Taking App With Firebase</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <section class="container">
+      <div class="header">
+        <h2>QuickNotes</h2>
+        <span> &#x1F4DD; </span>
+      </div>
+
+      <div class="main">
+        <div class="input-control">
+          <input
+            type="text"
+            id="Notes-input"
+            placeholder="Enter your note here..."
+          />
+          <button class="input-control-btn">Save Note</button>
+        </div>
+        <div class="note-list">
+          <h2>Notes List:</h2>
+          <ul class="list"></ul>
+        </div>
+        <p class="sfm">scroll for more <span class="sfm"> &DownArrow;</span></p>
+      </div>
+    </section>
+    <div class="overlay">
+      <div class="edit-input-Modal">
+        <h3>Edit Note</h3>
+        <input type="text" id="note-modal" />
+        <div class="edit-btn-confirm-container">
+          <button class="edit-confirm-btn">Save</button>
+          <button class="edit-cancel-btn">Cancel</button>
+        </div>
+      </div>
+    </div>
+<!-- 
+    <div class="Message-Modal">
+      <h3 class="message">Note cannot be empty</h3>
+      <button class="message-btn">OK</button>
+    </div> -->
+
+    <script src="script.js"></script>
+    <script src="test.js"></script>
+  </body>
+</html>

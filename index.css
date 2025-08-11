@@ -1,0 +1,228 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  background-color: rgb(39, 39, 39);
+  min-height: 100svh;
+  font-family: "poppins";
+  /* overflow: hidden; */
+}
+
+.container {
+  max-width: 450px;
+  padding: 4rem 2rem;
+  background-color: #222222;
+  margin: 50px auto;
+  border-radius: 12px;
+  color: #fff;
+  border: 1px solid #5fcaff;
+}
+
+.header {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1rem;
+  justify-content: center;
+  align-items: center;
+
+  h2 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 34px;
+    color: #5fcaff;
+  }
+
+  span {
+    font-size: 20px;
+  }
+}
+
+.input-control {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  input,
+  button {
+    width: 100%;
+    background-color: #222;
+    color: #fff;
+  }
+
+  input {
+    font-size: 16px;
+    padding: 1rem;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid rgb(217, 217, 217);
+    font-weight: bold;
+
+    &::placeholder {
+      color: #ccc;
+    }
+  }
+
+  button {
+    border: none;
+    padding: 1rem;
+    border-radius: 8px;
+    color: #3d3d3d;
+    background-color: #50e27c;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+  }
+}
+
+.note-list {
+  margin-top: 48px;
+  overflow-y: scroll;
+  height: 150px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: smooth;
+
+  h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+
+  li {
+    list-style-type: none;
+    border: 1px solid #e9e9e9;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+
+    .action-container {
+      display: flex;
+      gap: 1rem;
+    }
+
+    &:last-child {
+      margin-bottom: 30px;
+    }
+  }
+}
+
+.delete-btn,
+.edit-btn {
+  /* border: 1px solid black; */
+  padding: 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.sfm {
+  margin-top: 24px;
+
+  text-align: center;
+  color: #ccc;
+  cursor: pointer;
+}
+
+.note-list::-webkit-scrollbar {
+  display: none;
+}
+
+/* Modal Edit */
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.467);
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  display: none;
+}
+
+.Message-Modal {
+  background-color: #fff;
+  padding: 1.2rem 1.5rem;
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  border-radius: 12px;
+
+  h3{
+    font-size: 1rem;
+  }
+
+
+  button{
+     padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 100px;
+    margin-left: 8px;
+    width: 100%;
+    background-color:#5fcaff;
+    color: #fff;
+    cursor: pointer;
+
+  }
+}
+
+.edit-input-Modal {
+  background-color: #fff;
+  padding: 1.2rem 1rem;
+  width: 450px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  border-radius: 12px;
+  position: absolute;
+
+  h3 {
+    font-size: 2rem;
+  }
+
+  .edit-btn-confirm-container {
+    align-self: flex-end;
+  }
+
+  .edit-confirm-btn,
+  .edit-cancel-btn {
+    padding: 1rem 1.5rem;
+    border: none;
+    border-radius: 100px;
+    margin-left: 8px;
+    cursor: pointer;
+    font-weight: 500;
+  }
+
+  .edit-confirm-btn{
+    color: #fff;
+    background-color: #5fcaff;
+  }
+
+  .edit-cancel-btn{
+    background-color: #dbf3ff;
+    color: #5fcaff;
+  }
+  input {
+    width: 100%;
+    padding: 1rem;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid #ccc;
+  }
+}
